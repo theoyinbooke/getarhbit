@@ -1,439 +1,352 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import LegalLayout from "@/components/LegalLayout";
+import { Section, H3, P, UL, ExtLink, Mail } from "@/components/LegalText";
 
 export const metadata: Metadata = {
   title: "Privacy Policy — Arhbit",
-  description: "Arhbit Privacy Policy. Learn how we collect, use, and protect your personal information.",
+  description:
+    "What Arhbit collects, why, who sees it, and how to delete it, including Monitor, Shield, Coach and Arhbit Care.",
 };
 
 export default function PrivacyPolicy() {
   return (
-    <LegalLayout title="Privacy Policy" lastUpdated="March 14, 2026">
+    <LegalLayout title="Privacy Policy" lastUpdated="December 1, 2026">
       <Section>
         <P>
-          Arhbit (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) operates the Arhbit
-          mobile application (the &ldquo;App&rdquo;) and the website located at arhbit.com (the
-          &ldquo;Website&rdquo;). This Privacy Policy explains how we collect, use, disclose, and
-          safeguard your information when you use our App and Website (collectively, the
-          &ldquo;Service&rdquo;).
-        </P>
-        <P>
-          By using the Service, you agree to the collection and use of information in accordance
-          with this policy. If you do not agree with this policy, please do not use the Service.
+          Arhbit (&ldquo;we&rdquo;, &ldquo;us&rdquo;) runs the Arhbit mobile app and arhbit.com.
+          This policy explains what we collect, why, who sees it, and how to delete it.
         </P>
       </Section>
 
-      <Section title="1. Information We Collect">
-        <H3>1.1 Information You Provide Directly</H3>
+      <Section title="The short version">
         <UL>
+          <li>Monitor is off until you turn it on, and Android shows you when it&apos;s running.</li>
           <li>
-            <strong>Account information:</strong> When you create an account, we collect your name
-            and email address. You may also sign in using Google or Apple, in which case we receive
-            your name, email address, and profile identifier from those services.
+            If you turn on Monitor, your phone sends us the time you spend in apps and the names of
+            sites it looks up. We keep only what matches the categories you track.
           </li>
           <li>
-            <strong>Habit data:</strong> The names, descriptions, frequencies, and categories of
-            habits you create within the App.
+            Your accountability partners see the category, a count and a time. They never see which
+            sites you visited or which apps you used.
           </li>
+          <li>We don&apos;t sell your data, and we don&apos;t use it for advertising.</li>
           <li>
-            <strong>Completion data:</strong> Records of when you complete, skip, or miss habits,
-            including timestamps and any notes you attach.
-          </li>
-          <li>
-            <strong>Accountability partner information:</strong> If you invite an accountability
-            partner, we collect the email address you provide for that person. We send them
-            transactional emails on your behalf.
-          </li>
-          <li>
-            <strong>Calendar data:</strong> If you connect your Google Calendar or Microsoft
-            Calendar, we access your calendar solely to create catch-up events related to your
-            accountability habits. We do not read, store, or access any of your existing calendar
-            events.
-          </li>
-          <li>
-            <strong>Support communications:</strong> If you contact us for support, we collect the
-            content of your messages along with your email address.
-          </li>
-        </UL>
-
-        <H3>1.2 Information Collected Automatically</H3>
-        <UL>
-          <li>
-            <strong>Device information:</strong> Device type, operating system version, and unique
-            device identifiers for delivering push notifications.
-          </li>
-          <li>
-            <strong>Push notification tokens:</strong> If you enable notifications, we store a
-            push notification token to send you habit reminders and accountability alerts.
-          </li>
-        </UL>
-
-        <H3>1.3 Information We Do NOT Collect</H3>
-        <UL>
-          <li>We do <strong>not</strong> collect precise geolocation data.</li>
-          <li>We do <strong>not</strong> use analytics or advertising SDKs.</li>
-          <li>We do <strong>not</strong> track you across other apps or websites.</li>
-          <li>We do <strong>not</strong> sell, rent, or trade your personal data to third parties.</li>
-          <li>We do <strong>not</strong> use your data for advertising or ad targeting.</li>
-        </UL>
-      </Section>
-
-      <Section title="2. How We Use Your Information">
-        <P>We use the information we collect for the following purposes:</P>
-        <UL>
-          <li>
-            <strong>Providing the Service:</strong> To create and manage your account, track your
-            habits, calculate streaks, generate heatmaps, and manage your companion.
-          </li>
-          <li>
-            <strong>Accountability features:</strong> To send progress reports and nudge emails to
-            your designated accountability partner, and to schedule calendar events when habits go
-            off track.
-          </li>
-          <li>
-            <strong>Notifications:</strong> To send you habit reminders, streak alerts, and
-            accountability notifications that you have opted into.
-          </li>
-          <li>
-            <strong>Improving the Service:</strong> To understand how features are used and to fix
-            bugs and improve performance.
-          </li>
-          <li>
-            <strong>Customer support:</strong> To respond to your inquiries and resolve issues.
-          </li>
-          <li>
-            <strong>Legal compliance:</strong> To comply with applicable laws, regulations, and
-            legal processes.
+            You can delete your account and data from the app at any time, or{" "}
+            <Link href="/delete-account" className="text-lavender hover:underline">
+              without the app
+            </Link>
+            .
           </li>
         </UL>
       </Section>
 
-      <Section title="3. How We Share Your Information">
+      <Section title="1. What we collect">
+        <H3>Your account</H3>
         <P>
-          We do not sell your personal information. We share your information only in the following
-          limited circumstances:
+          Your name and email address. If you sign in with Google or Apple, we receive your name,
+          email address and an account identifier from them.
         </P>
+
+        <H3>Habits</H3>
+        <P>
+          The habits you create, when you complete or skip them, slips and urges you log, and any
+          notes you add.
+        </P>
+
+        <H3>Monitor (Android only, and only if you turn it on)</H3>
+        <P>Monitor needs your agreement in the app, and Android&apos;s own permissions, before it starts.</P>
         <UL>
           <li>
-            <strong>Accountability partners:</strong> If you add an accountability partner, we
-            share your habit name, completion status, and streak information with them via email.
-            You control which habits have accountability partners and can remove a partner at any
-            time.
+            <strong>App usage.</strong> With Android&apos;s usage access permission, your phone reads
+            which apps you used, for how long, how often and when. It sends this to us. We keep the
+            records for apps in categories you track, and discard the rest.
           </li>
           <li>
-            <strong>Service providers:</strong> We use the following third-party services to
-            operate the App:
-            <UL>
-              <li>
-                <strong>Clerk</strong> (authentication) — processes your sign-in credentials.
-                See{" "}
-                <ExtLink href="https://clerk.com/privacy">Clerk&apos;s Privacy Policy</ExtLink>.
-              </li>
-              <li>
-                <strong>Convex</strong> (backend and database) — stores and processes your habit
-                data. See{" "}
-                <ExtLink href="https://www.convex.dev/privacy">Convex&apos;s Privacy Policy</ExtLink>.
-              </li>
-              <li>
-                <strong>Resend</strong> (email delivery) — sends transactional emails such as
-                accountability reports. See{" "}
-                <ExtLink href="https://resend.com/legal/privacy-policy">
-                  Resend&apos;s Privacy Policy
-                </ExtLink>.
-              </li>
-              <li>
-                <strong>Expo / EAS</strong> (push notifications and app distribution) — delivers
-                push notifications to your device. See{" "}
-                <ExtLink href="https://expo.dev/privacy">Expo&apos;s Privacy Policy</ExtLink>.
-              </li>
-            </UL>
+            <strong>Site names.</strong> Monitor uses a VPN that runs on your phone, because Android
+            only shows site names to apps this way. It reads the names of sites your phone looks up
+            (for example, example.com), never the pages, what you type or what you see. All other
+            traffic carries on as normal, and there is no remote VPN server. Your phone sends us the
+            site names with counts and times. We keep the ones in categories you track, and discard
+            the rest. Names waiting to be sent stay on your phone for up to 30 days.
           </li>
           <li>
-            <strong>Legal requirements:</strong> We may disclose your information if required to do
-            so by law or in response to valid requests by public authorities.
+            <strong>Your list of apps.</strong> When you add an app to a category, the app reads the
+            list of apps on your phone so you can pick from it. That list stays on your phone. We only
+            receive the apps you add.
+          </li>
+          <li>
+            <strong>Device details.</strong> A device identifier created by Arhbit, your device name
+            and model, Android version, app version, time zone, and whether monitoring is running.
+          </li>
+        </UL>
+        <P>Android shows a notification the whole time site monitoring is running.</P>
+
+        <H3>Shield</H3>
+        <UL>
+          <li>
+            <strong>Guard.</strong> Lists of sites to block are sent to your phone, and blocking
+            happens on your phone. We receive counts of blocks by category and day, not the sites.
+          </li>
+          <li>
+            <strong>Urge SOS.</strong> The strength of an urge, how it ended, and any note you write.
+          </li>
+          <li>
+            <strong>Pauses.</strong> Requests to pause Guard, your reason, and who answered.
+          </li>
+          <li>
+            <strong>Gambling toolkit.</strong> The steps you complete, and an estimate of what you
+            used to spend, if you enter one.
+          </li>
+          <li>
+            <strong>Subscription.</strong> Your plan, its status and renewal date, and a Google Play
+            purchase token. We never see your card details.
+          </li>
+        </UL>
+
+        <H3>Coach</H3>
+        <P>
+          Your messages, Coach&apos;s replies, a running summary of long chats, and the things Coach
+          remembers about you, which you can review and remove in Settings. Coach can also read your
+          habit history. It doesn&apos;t receive your Monitor data, and it doesn&apos;t see which sites
+          you visited.
+        </P>
+
+        <H3>Calendar</H3>
+        <P>
+          If you connect Google or Microsoft Calendar, we store encrypted access tokens. We use them
+          to add events you ask for, such as catch-up meetings. Coach can also check when you&apos;re
+          busy, which reads the start and end times of your events, not their titles or details. On
+          iPhone, Coach can open Apple&apos;s own event screen for you to save an event, without Arhbit
+          reading your calendar.
+        </P>
+
+        <H3>Partners and counsellors</H3>
+        <P>
+          The name and email address you give us for a partner, and messages and reactions they send
+          you. If you join Arhbit Care, the counsellor&apos;s details and your connection to them.
+        </P>
+
+        <H3>Payments on our website</H3>
+        <P>
+          If you sponsor someone&apos;s Shield or pay for Arhbit Care on our website, Stripe handles
+          the payment. We receive your email address, your plan and its status. We never see your
+          card details.
+        </P>
+
+        <H3>Support and device data</H3>
+        <P>
+          Messages you send to support, and a push notification token if you turn on notifications.
+        </P>
+
+        <H3>What we don&apos;t collect</H3>
+        <UL>
+          <li>Precise location.</li>
+          <li>The content of pages you visit or anything you type on them.</li>
+          <li>
+            We don&apos;t use advertising or analytics SDKs, we don&apos;t track you across other
+            companies&apos; apps or websites, and we don&apos;t use your data for advertising.
           </li>
         </UL>
       </Section>
 
-      <Section title="4. Data Storage and Security">
+      <Section title="2. How we use it">
         <UL>
           <li>
-            Your data is stored on servers operated by Convex, located in the United States.
+            To run the app: tracking habits, calculating streaks, producing Monitor summaries,
+            reports and milestones, and blocking sites with Guard.
+          </li>
+          <li>To keep the partners you chose informed.</li>
+          <li>To run Coach and generate insights, as described in section 4.</li>
+          <li>To send the notifications and emails you&apos;ve set up.</li>
+          <li>To manage your subscription and any sponsorship or Care plan.</li>
+          <li>To respond to you, fix problems and keep the service secure.</li>
+          <li>To meet our legal obligations.</li>
+        </UL>
+      </Section>
+
+      <Section title="3. Who sees your information">
+        <P>
+          <strong>Accountability partners you add.</strong> Depending on your settings, they receive
+          habit names, whether you completed them and your streaks. For Monitor and Shield, they see
+          the category, counts, times, clean days and coverage, urges you rode out, Guard pauses,
+          changes to your Guard settings, and whether monitoring is off or your phone has stopped
+          reporting. <strong>They never see which sites you visited or which apps you used.</strong>{" "}
+          You can remove a partner at any time. Partners can stop our emails with a link in any of
+          them, and we&apos;ll let you know if they do.
+        </P>
+        <P>
+          <strong>Counsellors, if you join Arhbit Care.</strong> Your counsellor sees counts, times
+          and coverage, never the sites. You can leave Care at any time.
+        </P>
+        <P>
+          <strong>Sponsors.</strong> A partner who sponsors your Shield pays through Stripe on our
+          website. They don&apos;t see your payment details, and you don&apos;t see theirs.
+        </P>
+        <P>We don&apos;t sell your personal information or share it for advertising.</P>
+      </Section>
+
+      <Section title="4. Service providers">
+        <P>These companies process data for us, only to provide the service:</P>
+        <UL>
+          <li>
+            <strong>Clerk</strong>, for sign-in.{" "}
+            <ExtLink href="https://clerk.com/legal/privacy">Privacy policy</ExtLink>
           </li>
           <li>
-            Calendar OAuth refresh tokens are encrypted at rest using AES-256-GCM encryption before
-            storage.
+            <strong>Convex</strong>, our backend and database, in the United States.{" "}
+            <ExtLink href="https://www.convex.dev/legal/privacy">Privacy policy</ExtLink>
           </li>
           <li>
-            All data transmitted between your device and our servers is encrypted using TLS
-            (Transport Layer Security).
+            <strong>Resend</strong>, for sending email.{" "}
+            <ExtLink href="https://resend.com/legal/privacy-policy">Privacy policy</ExtLink>
           </li>
           <li>
-            We implement reasonable administrative, technical, and physical safeguards to protect
-            your data. However, no method of transmission over the Internet or electronic storage
-            is 100% secure, and we cannot guarantee absolute security.
+            <strong>Expo</strong>, for app updates and push notifications.{" "}
+            <ExtLink href="https://expo.dev/privacy">Privacy policy</ExtLink>
+          </li>
+          <li>
+            <strong>Google Play</strong>, for subscription payments in the app.{" "}
+            <ExtLink href="https://policies.google.com/privacy">Privacy policy</ExtLink>
+          </li>
+          <li>
+            <strong>Stripe</strong>, for sponsor and counsellor payments on our website. Stripe is
+            not used inside the app.{" "}
+            <ExtLink href="https://stripe.com/privacy">Privacy policy</ExtLink>
+          </li>
+          <li>
+            <strong>OpenRouter</strong>, and the AI model provider it routes to, for Coach. Your
+            messages and the context Coach reads are sent to generate replies. We use OpenRouter&apos;s
+            settings that route only to providers that don&apos;t retain your data or use it for
+            training.{" "}
+            <ExtLink href="https://openrouter.ai/privacy">Privacy policy</ExtLink>
+          </li>
+          <li>
+            <strong>Groq</strong>, for habit, Monitor and monthly Wrap insights. It receives
+            summaries such as habit names, categories, minutes, streaks and the names of your
+            most-used apps, but not site names.{" "}
+            <ExtLink href="https://groq.com/privacy-policy">Privacy policy</ExtLink>
+          </li>
+          <li>
+            <strong>Google and Microsoft</strong>, for calendar features, if you connect them.{" "}
+            <ExtLink href="https://policies.google.com/privacy">Google</ExtLink> ·{" "}
+            <ExtLink href="https://privacy.microsoft.com/privacystatement">Microsoft</ExtLink>
           </li>
         </UL>
       </Section>
 
-      <Section title="5. Data Retention">
+      <Section title="5. How long we keep it">
+        <P>
+          We keep your data until you delete your account, or until you remove it in the app where
+          that&apos;s offered. Notifications are removed after a few days, apart from those in your
+          accountability inbox.
+        </P>
+
+        <H3>Deleting your account</H3>
+        <P>
+          You can delete your account in <strong>Settings &gt; Delete account</strong>, or without
+          the app by following the steps on our{" "}
+          <Link href="/delete-account" className="text-lavender hover:underline">
+            account deletion page
+          </Link>
+          . Deleting in the app permanently removes your account, sign-in details, habits, Monitor
+          history, reports, Coach chats and memories, urge records, partners and subscription records
+          from our systems straight away. Monitoring stops on your phone, and anything waiting to be
+          sent is removed. Requests by email are completed within 30 days.
+        </P>
+        <P>Two things to know:</P>
         <UL>
           <li>
-            <strong>Account data:</strong> We retain your account information and habit data for as
-            long as your account is active.
+            Deleting your account doesn&apos;t cancel a Google Play subscription. Cancel it in Google
+            Play as well, or you may keep being charged.
           </li>
           <li>
-            <strong>Deleted accounts:</strong> When you delete your account, we delete all
-            associated personal data within 30 days, except where we are required to retain it by
-            law.
-          </li>
-          <li>
-            <strong>Accountability emails:</strong> Transactional emails sent through our email
-            provider are retained according to the provider&apos;s retention policies and are not
-            stored separately by Arhbit.
+            We keep a list of email addresses that have asked not to hear from us, so we can respect
+            that. Google, Stripe and email providers keep their own records under their own policies.
+            Reports a partner already received by email stay in their inbox.
           </li>
         </UL>
+        <P>Backups held by our providers are removed on their normal schedule.</P>
       </Section>
 
-      <Section title="6. Your Rights and Choices">
-        <H3>6.1 All Users</H3>
+      <Section title="6. Security">
+        <P>
+          Data between your phone and our servers is encrypted in transit. Calendar tokens are
+          encrypted when stored. Links in partner emails expire. No system is perfectly secure, and
+          we can&apos;t guarantee absolute security.
+        </P>
+      </Section>
+
+      <Section title="7. Your rights">
+        <P>
+          You can see and change most of your data in the app, delete it as described above, and
+          contact <Mail to="privacy@arhbit.com" /> for a copy of your data or with any other request.
+          You can turn off Monitor, Coach memory, notifications and calendar access at any time.
+        </P>
+        <P>
+          <strong>In the EEA and UK</strong>, you also have rights to access, correct, erase,
+          restrict and object to processing, and to data portability, and you can complain to your
+          data protection authority. We rely on your explicit consent for Monitor, for sensitive
+          information about your recovery, and for notifications; on our contract with you to provide
+          the service; and on our legitimate interests in keeping it secure and working. You can
+          withdraw consent at any time by turning the feature off.
+        </P>
+        <P>
+          <strong>In California</strong>, you have rights to know, delete and correct your
+          information, and not to be treated differently for using them. We don&apos;t sell or share
+          personal information as those laws define it. We respond within 45 days.
+        </P>
+      </Section>
+
+      <Section title="8. Children">
+        <P>
+          Arhbit is for adults. It isn&apos;t for anyone under 18, and we don&apos;t knowingly
+          collect their data. Contact <Mail to="privacy@arhbit.com" /> if you think a child has given
+          us information, and we&apos;ll delete it.
+        </P>
+      </Section>
+
+      <Section title="9. International transfers">
+        <P>
+          Your information is processed in the United States, where our providers operate. For
+          transfers from the EEA and UK, we rely on appropriate safeguards such as the standard
+          contractual clauses our providers offer.
+        </P>
+      </Section>
+
+      <Section title="10. Apple App Store and Google Play">
+        <P>
+          Arhbit doesn&apos;t track you across other companies&apos; apps or websites and doesn&apos;t
+          use Apple&apos;s advertising identifier, so it doesn&apos;t ask for App Tracking
+          Transparency permission. Monitor and Shield are available on Android only. The data
+          described in this policy is what we declare in the App Store privacy labels and Google
+          Play&apos;s Data safety section.
+        </P>
+      </Section>
+
+      <Section title="11. Changes">
+        <P>
+          We&apos;ll post changes here and update the date above. For material changes, we&apos;ll
+          also tell you in the app.
+        </P>
+      </Section>
+
+      <Section title="12. Contact">
         <UL>
           <li>
-            <strong>Access and portability:</strong> You can request a copy of your personal data
-            at any time by contacting us at{" "}
-            <a href="mailto:privacy@arhbit.com" className="text-lavender hover:underline">
-              privacy@arhbit.com
-            </a>.
+            <strong>Privacy:</strong> <Mail to="privacy@arhbit.com" />
           </li>
           <li>
-            <strong>Correction:</strong> You can update your account information within the App at
-            any time.
-          </li>
-          <li>
-            <strong>Deletion:</strong> You can delete your account and all associated data from
-            within the App settings or by contacting us.
-          </li>
-          <li>
-            <strong>Notifications:</strong> You can disable push notifications at any time through
-            your device settings or the App settings.
-          </li>
-          <li>
-            <strong>Calendar access:</strong> You can disconnect your calendar at any time from
-            the App settings. We will delete the stored OAuth tokens immediately.
-          </li>
-          <li>
-            <strong>Accountability partners:</strong> You can remove accountability partners at
-            any time, which immediately stops all data sharing with that person.
-          </li>
-        </UL>
-
-        <H3>6.2 European Economic Area (EEA) Residents — GDPR</H3>
-        <P>
-          If you are located in the EEA, you have additional rights under the General Data
-          Protection Regulation (GDPR):
-        </P>
-        <UL>
-          <li>
-            <strong>Legal basis for processing:</strong> We process your data based on (a) your
-            consent (e.g., enabling notifications), (b) performance of a contract (providing the
-            Service), and (c) our legitimate interests (improving the Service and preventing
-            fraud).
-          </li>
-          <li>
-            <strong>Right to object:</strong> You may object to processing based on legitimate
-            interests.
-          </li>
-          <li>
-            <strong>Right to restriction:</strong> You may request that we restrict processing of
-            your data in certain circumstances.
-          </li>
-          <li>
-            <strong>Right to erasure:</strong> You may request deletion of your personal data.
-          </li>
-          <li>
-            <strong>Data portability:</strong> You may request your data in a structured,
-            commonly-used, machine-readable format.
-          </li>
-          <li>
-            <strong>Supervisory authority:</strong> You have the right to lodge a complaint with
-            your local data protection authority.
-          </li>
-        </UL>
-
-        <H3>6.3 California Residents — CCPA / CPRA</H3>
-        <P>
-          If you are a California resident, the California Consumer Privacy Act (CCPA) and
-          California Privacy Rights Act (CPRA) provide you with specific rights:
-        </P>
-        <UL>
-          <li>
-            <strong>Right to know:</strong> You may request that we disclose the categories and
-            specific pieces of personal information we have collected about you.
-          </li>
-          <li>
-            <strong>Right to delete:</strong> You may request deletion of your personal
-            information.
-          </li>
-          <li>
-            <strong>Right to opt-out of sale:</strong> We do not sell personal information. We do
-            not share personal information for cross-context behavioral advertising.
-          </li>
-          <li>
-            <strong>Non-discrimination:</strong> We will not discriminate against you for
-            exercising your CCPA rights.
-          </li>
-        </UL>
-        <P>
-          To exercise these rights, contact us at{" "}
-          <a href="mailto:privacy@arhbit.com" className="text-lavender hover:underline">
-            privacy@arhbit.com
-          </a>. We will respond within 45 days.
-        </P>
-      </Section>
-
-      <Section title="7. Children's Privacy">
-        <P>
-          The Service is not directed to children under the age of 13 (or 16 in the EEA). We do
-          not knowingly collect personal information from children under these ages. If we become
-          aware that we have collected personal information from a child under the applicable age
-          without parental consent, we will take steps to delete that information promptly. If you
-          believe a child has provided us with personal information, please contact us at{" "}
-          <a href="mailto:privacy@arhbit.com" className="text-lavender hover:underline">
-            privacy@arhbit.com
-          </a>.
-        </P>
-      </Section>
-
-      <Section title="8. International Data Transfers">
-        <P>
-          Your information may be transferred to and processed in the United States, where our
-          service providers operate. If you are located outside the United States, please be aware
-          that data protection laws in the United States may differ from those in your
-          jurisdiction. By using the Service, you consent to the transfer of your information to
-          the United States.
-        </P>
-        <P>
-          For EEA residents, we ensure appropriate safeguards are in place for international
-          transfers, including standard contractual clauses approved by the European Commission.
-        </P>
-      </Section>
-
-      <Section title="9. Third-Party Links">
-        <P>
-          The Service may contain links to third-party websites or services. We are not responsible
-          for the privacy practices of those third parties. We encourage you to read the privacy
-          policies of any third-party services you access.
-        </P>
-      </Section>
-
-      <Section title="10. Changes to This Privacy Policy">
-        <P>
-          We may update this Privacy Policy from time to time. We will notify you of material
-          changes by posting the updated policy in the App and on our Website, and by updating the
-          &ldquo;Last updated&rdquo; date. Your continued use of the Service after any changes
-          constitutes your acceptance of the updated policy.
-        </P>
-      </Section>
-
-      <Section title="11. Contact Us">
-        <P>If you have questions or concerns about this Privacy Policy, please contact us:</P>
-        <UL>
-          <li>
-            <strong>Email:</strong>{" "}
-            <a href="mailto:privacy@arhbit.com" className="text-lavender hover:underline">
-              privacy@arhbit.com
-            </a>
-          </li>
-          <li>
-            <strong>General support:</strong>{" "}
-            <a href="mailto:support@arhbit.com" className="text-lavender hover:underline">
-              support@arhbit.com
-            </a>
+            <strong>Support:</strong> <Mail to="support@arhbit.com" />
           </li>
           <li>
             <strong>Website:</strong>{" "}
             <a href="https://arhbit.com" className="text-lavender hover:underline">
-              https://arhbit.com
+              arhbit.com
             </a>
           </li>
         </UL>
       </Section>
-
-      <Section title="12. Apple App Store and Google Play Additional Disclosures">
-        <H3>12.1 Apple App Tracking Transparency</H3>
-        <P>
-          Arhbit does <strong>not</strong> track you across other companies&apos; apps or websites.
-          We do not participate in the Apple advertising ecosystem and do not use the IDFA
-          (Identifier for Advertisers). The App does not request App Tracking Transparency
-          permission because tracking is not performed.
-        </P>
-
-        <H3>12.2 Apple Privacy Nutrition Labels</H3>
-        <P>The data we collect, as disclosed in the App Store privacy labels:</P>
-        <UL>
-          <li>
-            <strong>Contact Info (Email, Name):</strong> Used for account creation and app
-            functionality. Linked to your identity.
-          </li>
-          <li>
-            <strong>Identifiers (User ID):</strong> Used for app functionality. Linked to your
-            identity.
-          </li>
-        </UL>
-        <P>Data <strong>not</strong> collected: Location, health, fitness, financial, browsing history, search history, contacts, photos, audio, gameplay, advertising data, diagnostics.</P>
-
-        <H3>12.3 Google Play Data Safety</H3>
-        <P>As disclosed in the Google Play Data Safety section:</P>
-        <UL>
-          <li><strong>Data shared with third parties:</strong> None.</li>
-          <li>
-            <strong>Data collected:</strong> Name, email address (account management and app
-            functionality).
-          </li>
-          <li><strong>Data encrypted in transit:</strong> Yes.</li>
-          <li><strong>Data deletion available:</strong> Yes. Users can request account and data deletion.</li>
-        </UL>
-      </Section>
     </LegalLayout>
-  );
-}
-
-function Section({ title, children }: { title?: string; children: React.ReactNode }) {
-  return (
-    <section className="mb-10">
-      {title && (
-        <h2 className="text-2xl font-bold text-text mb-4 mt-10">{title}</h2>
-      )}
-      {children}
-    </section>
-  );
-}
-
-function H3({ children }: { children: React.ReactNode }) {
-  return <h3 className="text-lg font-semibold text-text mb-2 mt-6">{children}</h3>;
-}
-
-function P({ children }: { children: React.ReactNode }) {
-  return <p className="text-text-secondary leading-relaxed mb-4">{children}</p>;
-}
-
-function UL({ children }: { children: React.ReactNode }) {
-  return (
-    <ul className="list-disc list-outside pl-6 mb-4 space-y-2 text-text-secondary leading-relaxed">
-      {children}
-    </ul>
-  );
-}
-
-function ExtLink({ href, children }: { href: string; children: React.ReactNode }) {
-  return (
-    <a
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="text-lavender hover:underline"
-    >
-      {children}
-    </a>
   );
 }

@@ -52,6 +52,9 @@ export default function LegalLayout({
             <Link href="/terms" className="text-xs text-text-secondary hover:text-lavender transition-colors">
               Terms of Service
             </Link>
+            <Link href="/delete-account" className="text-xs text-text-secondary hover:text-lavender transition-colors">
+              Delete account
+            </Link>
             <a href="mailto:support@arhbit.com" className="text-xs text-text-secondary hover:text-lavender transition-colors">
               Contact
             </a>

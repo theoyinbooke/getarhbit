@@ -499,6 +499,9 @@ function Footer() {
                 <Link href="/terms" className="text-sm text-text-secondary hover:text-lavender transition-colors">
                   Terms of Service
                 </Link>
+                <Link href="/delete-account" className="text-sm text-text-secondary hover:text-lavender transition-colors">
+                  Delete account
+                </Link>
               </div>
             </div>
             <div>
