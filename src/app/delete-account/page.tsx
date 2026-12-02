@@ -84,7 +84,7 @@ export default function DeleteAccount() {
         </UL>
         <P>
           Backups held by our providers are removed on their normal schedule. Read more in our{" "}
-          <Link href="/privacy" className="text-lavender hover:underline">
+          <Link href="/privacy" className="text-lavender-ink underline decoration-lavender/40 underline-offset-[3px] hover:decoration-lavender-ink">
             Privacy Policy
           </Link>
           .

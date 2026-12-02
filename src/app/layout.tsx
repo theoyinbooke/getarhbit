@@ -1,37 +1,24 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Newsreader } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const newsreader = Newsreader({
+  variable: "--font-newsreader",
   subsets: ["latin"],
+  style: ["normal", "italic"],
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+const description =
+  "Arhbit is a habit tracker for building good habits and breaking hard ones, with partners who keep you honest. On iPhone and Android.";
 
 export const metadata: Metadata = {
-  title: "Arhbit — Build Habits That Stick",
-  description:
-    "Arhbit transforms habit tracking into a journey of nurturing growth. Every tap feeds a companion who believes in you. Build lasting habits with accountability partners, smart streaks, and a calming experience rooted in African wisdom.",
+  title: "Arhbit — Small steps. Lasting habits.",
+  description,
   metadataBase: new URL("https://arhbit.com"),
-  keywords: [
-    "habit tracker",
-    "habit tracking app",
-    "accountability partner",
-    "build habits",
-    "streak tracker",
-    "daily habits",
-    "habit companion",
-    "iOS habit app",
-    "Android habit app",
-  ],
   openGraph: {
-    title: "Arhbit — Build Habits That Stick",
-    description:
-      "Transform habit tracking into a journey of nurturing growth. Accountability partners, smart streaks, and a companion who grows with you.",
+    title: "Arhbit — Small steps. Lasting habits.",
+    description,
     url: "https://arhbit.com",
     siteName: "Arhbit",
     locale: "en_US",
@@ -41,16 +28,15 @@ export const metadata: Metadata = {
         url: "https://arhbit.com/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Arhbit — Build Habits That Stick",
+        alt: "Arhbit. Small steps. Lasting habits.",
         type: "image/png",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Arhbit — Build Habits That Stick",
-    description:
-      "Transform habit tracking into a journey of nurturing growth. Accountability partners, smart streaks, and a companion who grows with you.",
+    title: "Arhbit — Small steps. Lasting habits.",
+    description,
     images: ["https://arhbit.com/og-image.png"],
   },
   robots: {
@@ -65,12 +51,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
+    <html lang="en" className={newsreader.variable}>
+      <body>{children}</body>
     </html>
   );
 }

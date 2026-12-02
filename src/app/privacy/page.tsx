@@ -33,7 +33,7 @@ export default function PrivacyPolicy() {
           <li>We don&apos;t sell your data, and we don&apos;t use it for advertising.</li>
           <li>
             You can delete your account and data from the app at any time, or{" "}
-            <Link href="/delete-account" className="text-lavender hover:underline">
+            <Link href="/delete-account" className="text-lavender-ink underline decoration-lavender/40 underline-offset-[3px] hover:decoration-lavender-ink">
               without the app
             </Link>
             .
@@ -246,7 +246,7 @@ export default function PrivacyPolicy() {
         <P>
           You can delete your account in <strong>Settings &gt; Delete account</strong>, or without
           the app by following the steps on our{" "}
-          <Link href="/delete-account" className="text-lavender hover:underline">
+          <Link href="/delete-account" className="text-lavender-ink underline decoration-lavender/40 underline-offset-[3px] hover:decoration-lavender-ink">
             account deletion page
           </Link>
           . Deleting in the app permanently removes your account, sign-in details, habits, Monitor
@@ -341,7 +341,7 @@ export default function PrivacyPolicy() {
           </li>
           <li>
             <strong>Website:</strong>{" "}
-            <a href="https://arhbit.com" className="text-lavender hover:underline">
+            <a href="https://arhbit.com" className="text-lavender-ink underline decoration-lavender/40 underline-offset-[3px] hover:decoration-lavender-ink">
               arhbit.com
             </a>
           </li>

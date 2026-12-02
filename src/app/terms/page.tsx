@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import LegalLayout from "@/components/LegalLayout";
+import { Section, H3, P, UL, InLink } from "@/components/LegalText";
 
 export const metadata: Metadata = {
   title: "Terms of Service — Arhbit",
@@ -8,13 +9,13 @@ export const metadata: Metadata = {
 
 export default function TermsOfService() {
   return (
-    <LegalLayout title="Terms of Service" lastUpdated="March 14, 2026">
+    <LegalLayout title="Terms of Service" lastUpdated="December 1, 2026">
       <Section>
         <P>
           These Terms of Service (&ldquo;Terms&rdquo;) govern your access to and use of the Arhbit
           mobile application (the &ldquo;App&rdquo;) and the website located at arhbit.com (the
-          &ldquo;Website&rdquo;), operated by Arhbit (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or
-          &ldquo;our&rdquo;). Together, the App and Website are referred to as the
+          &ldquo;Website&rdquo;), operated by Agnosys Health Inc. (&ldquo;Arhbit,&rdquo; &ldquo;we,&rdquo;
+          &ldquo;us,&rdquo; or &ldquo;our&rdquo;). Together, the App and Website are referred to as the
           &ldquo;Service.&rdquo;
         </P>
         <P>
@@ -25,10 +26,8 @@ export default function TermsOfService() {
 
       <Section title="1. Eligibility">
         <P>
-          You must be at least 13 years of age (or 16 in the European Economic Area) to use the
-          Service. By using the Service, you represent and warrant that you meet the applicable age
-          requirement. If you are under the age of 18, you represent that your parent or legal
-          guardian has reviewed and agreed to these Terms on your behalf.
+          You must be at least 18 years old to use the Service. By using the Service, you represent
+          and warrant that you are 18 or older.
         </P>
       </Section>
 
@@ -48,7 +47,7 @@ export default function TermsOfService() {
           </li>
           <li>
             You must notify us immediately at{" "}
-            <a href="mailto:support@arhbit.com" className="text-lavender hover:underline">
+            <a href="mailto:support@arhbit.com" className="text-lavender-ink underline decoration-lavender/40 underline-offset-[3px] hover:decoration-lavender-ink">
               support@arhbit.com
             </a>{" "}
             if you suspect unauthorized access to your account.
@@ -135,17 +134,21 @@ export default function TermsOfService() {
       <Section title="5. Subscriptions and Payments">
         <H3>5.1 Premium Features</H3>
         <P>
-          Certain features of the Service may require a paid subscription or one-time purchase
-          (&ldquo;Premium Features&rdquo;). Pricing and available plans are displayed within the
-          App.
+          Some features of the Service require a paid subscription (&ldquo;Premium
+          Features&rdquo;), including Arhbit Shield, sponsorships and Arhbit Care. Current prices
+          are shown in the App and on the Website before you pay.
         </P>
 
         <H3>5.2 Billing</H3>
         <UL>
           <li>
-            All purchases are processed through the Apple App Store or Google Play Store
-            (collectively, &ldquo;App Stores&rdquo;). Your purchase is subject to the terms and
-            conditions of the respective App Store.
+            Purchases made in the App are processed by the Apple App Store or Google Play
+            (collectively, &ldquo;App Stores&rdquo;) and are subject to that store&apos;s terms.
+          </li>
+          <li>
+            Sponsorships (paying for another person&apos;s Shield) and Arhbit Care plans are bought
+            on our Website and processed by Stripe. Arhbit Care is billed per active client per
+            month.
           </li>
           <li>
             Subscription fees are billed in advance on a recurring basis (monthly or annually,
@@ -160,12 +163,14 @@ export default function TermsOfService() {
         <H3>5.3 Cancellation and Refunds</H3>
         <UL>
           <li>
-            You may cancel your subscription at any time through your App Store account settings.
-            Cancellation takes effect at the end of the current billing period.
+            You may cancel at any time. Cancel App Store purchases in your App Store account
+            settings, and sponsorships or Care plans from the links we provide or by emailing{" "}
+            <InLink href="mailto:support@arhbit.com">support@arhbit.com</InLink>. Cancellation
+            takes effect at the end of the current billing period.
           </li>
           <li>
-            Refunds are handled by the respective App Store in accordance with their refund
-            policies. We do not process refunds directly.
+            Refunds for App Store purchases are handled by that store under its refund policies.
+            For Website purchases, contact us and we will review your request.
           </li>
           <li>
             Upon cancellation, you will retain access to Premium Features until the end of your
@@ -202,8 +207,9 @@ export default function TermsOfService() {
 
       <Section title="7. Third-Party Services">
         <P>
-          The Service integrates with third-party services including Clerk (authentication), Google
-          Calendar, Microsoft Calendar, and Apple and Google sign-in. Your use of these third-party
+          The Service integrates with third-party services including Clerk (authentication), Stripe
+          (Website payments), Google Play and the App Store (in-app purchases), Google Calendar,
+          Microsoft Calendar, and Apple and Google sign-in. Your use of these third-party
           services is governed by their respective terms and privacy policies. We are not
           responsible for the practices of these third parties.
         </P>
@@ -226,8 +232,12 @@ export default function TermsOfService() {
             or lifestyle outcomes from using the Service.
           </li>
           <li>
-            The companion pet feature is for entertainment and motivational purposes only. The
-            virtual companion does not provide therapeutic, medical, or psychological guidance.
+            Arhbit Coach is an AI feature. Its suggestions can be wrong and are not therapeutic,
+            medical, or psychological guidance.
+          </li>
+          <li>
+            Arhbit Shield&apos;s blocking and monitoring tools help you keep a commitment you
+            choose. They will not catch everything, and you can turn them off at any time.
           </li>
         </UL>
       </Section>
@@ -276,7 +286,8 @@ export default function TermsOfService() {
         <UL>
           <li>
             <strong>By you:</strong> You may stop using the Service and delete your account at any
-            time from within the App settings.
+            time from the App settings or as described on our{" "}
+            <InLink href="/delete-account">account deletion page</InLink>.
           </li>
           <li>
             <strong>By us:</strong> We may suspend or terminate your access to the Service at any
@@ -424,45 +435,18 @@ export default function TermsOfService() {
         <UL>
           <li>
             <strong>Email:</strong>{" "}
-            <a href="mailto:support@arhbit.com" className="text-lavender hover:underline">
+            <a href="mailto:support@arhbit.com" className="text-lavender-ink underline decoration-lavender/40 underline-offset-[3px] hover:decoration-lavender-ink">
               support@arhbit.com
             </a>
           </li>
           <li>
             <strong>Website:</strong>{" "}
-            <a href="https://arhbit.com" className="text-lavender hover:underline">
+            <a href="https://arhbit.com" className="text-lavender-ink underline decoration-lavender/40 underline-offset-[3px] hover:decoration-lavender-ink">
               https://arhbit.com
             </a>
           </li>
         </UL>
       </Section>
     </LegalLayout>
-  );
-}
-
-function Section({ title, children }: { title?: string; children: React.ReactNode }) {
-  return (
-    <section className="mb-10">
-      {title && (
-        <h2 className="text-2xl font-bold text-text mb-4 mt-10">{title}</h2>
-      )}
-      {children}
-    </section>
-  );
-}
-
-function H3({ children }: { children: React.ReactNode }) {
-  return <h3 className="text-lg font-semibold text-text mb-2 mt-6">{children}</h3>;
-}
-
-function P({ children }: { children: React.ReactNode }) {
-  return <p className="text-text-secondary leading-relaxed mb-4">{children}</p>;
-}
-
-function UL({ children }: { children: React.ReactNode }) {
-  return (
-    <ul className="list-disc list-outside pl-6 mb-4 space-y-2 text-text-secondary leading-relaxed">
-      {children}
-    </ul>
   );
 }
