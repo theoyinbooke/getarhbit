@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicy() {
   return (
-    <LegalLayout title="Privacy Policy" lastUpdated="December 1, 2026">
+    <LegalLayout title="Privacy Policy" lastUpdated="December 23, 2026">
       <Section>
         <P>
           Arhbit (&ldquo;we&rdquo;, &ldquo;us&rdquo;) runs the Arhbit mobile app and arhbit.com.
@@ -23,8 +23,9 @@ export default function PrivacyPolicy() {
         <UL>
           <li>Monitor is off until you turn it on, and Android shows you when it&apos;s running.</li>
           <li>
-            If you turn on Monitor, your phone sends us the time you spend in apps and the names of
-            sites it looks up. We keep only what matches the categories you track.
+            If you turn on Monitor on Android, your phone sends us the time you spend in apps and the
+            names of sites it looks up. We keep only what matches the categories you track. On iPhone,
+            your Screen Time usage stays on your phone.
           </li>
           <li>
             Your accountability partners see the category, a count and a time. They never see which
@@ -54,7 +55,7 @@ export default function PrivacyPolicy() {
           notes you add.
         </P>
 
-        <H3>Monitor (Android only, and only if you turn it on)</H3>
+        <H3>Monitor on Android (only if you turn it on)</H3>
         <P>Monitor needs your agreement in the app, and Android&apos;s own permissions, before it starts.</P>
         <UL>
           <li>
@@ -82,11 +83,19 @@ export default function PrivacyPolicy() {
         </UL>
         <P>Android shows a notification the whole time site monitoring is running.</P>
 
+        <H3>Monitor and Guard on iPhone (only if you turn them on)</H3>
+        <P>
+          On iPhone, Monitor and Guard use Apple&apos;s Screen Time, and need your permission first.
+          The apps and sites you choose, how long you use them and what gets blocked stay on your
+          phone. We receive the categories you turn on and the limits you set for them.
+        </P>
+
         <H3>Shield</H3>
         <UL>
           <li>
             <strong>Guard.</strong> Lists of sites to block are sent to your phone, and blocking
-            happens on your phone. We receive counts of blocks by category and day, not the sites.
+            happens on your phone. On Android, we receive counts of blocks by category and day, not
+            the sites. On iPhone, we don&apos;t receive block counts.
           </li>
           <li>
             <strong>Urge SOS.</strong> The strength of an urge, how it ended, and any note you write.
@@ -99,8 +108,8 @@ export default function PrivacyPolicy() {
             used to spend, if you enter one.
           </li>
           <li>
-            <strong>Subscription.</strong> Your plan, its status and renewal date, and a Google Play
-            purchase token. We never see your card details.
+            <strong>Subscription.</strong> Your plan, its status and renewal date, and a purchase
+            identifier from Google Play or the App Store. We never see your card details.
           </li>
         </UL>
 
@@ -139,12 +148,28 @@ export default function PrivacyPolicy() {
           Messages you send to support, and a push notification token if you turn on notifications.
         </P>
 
+        <H3>Crash reports</H3>
+        <P>
+          If Arhbit crashes or runs into an error, it can send a report with the error, the part of
+          the app that was open, your phone model and its state (such as free memory and battery
+          level), language and time zone, system version, app version and a random ID for that
+          installation. It doesn&apos;t include your name, email, habits, messages or any sites, and
+          we don&apos;t store your IP address or location with it.
+        </P>
+
+        <H3>Anonymous totals</H3>
+        <P>
+          We count how many people reach a few steps each day, such as creating a first habit or
+          starting a trial. We store only the date, the step and the total, so a count can&apos;t be
+          linked to you.
+        </P>
+
         <H3>What we don&apos;t collect</H3>
         <UL>
           <li>Precise location.</li>
           <li>The content of pages you visit or anything you type on them.</li>
           <li>
-            We don&apos;t use advertising or analytics SDKs, we don&apos;t track you across other
+            We don&apos;t use advertising or behaviour-tracking SDKs, we don&apos;t track you across other
             companies&apos; apps or websites, and we don&apos;t use your data for advertising.
           </li>
         </UL>
@@ -206,8 +231,10 @@ export default function PrivacyPolicy() {
             <ExtLink href="https://expo.dev/privacy">Privacy policy</ExtLink>
           </li>
           <li>
-            <strong>Google Play</strong>, for subscription payments in the app.{" "}
-            <ExtLink href="https://policies.google.com/privacy">Privacy policy</ExtLink>
+            <strong>Google Play and Apple&apos;s App Store</strong>, for subscription payments in the
+            app.{" "}
+            <ExtLink href="https://policies.google.com/privacy">Google</ExtLink> ·{" "}
+            <ExtLink href="https://www.apple.com/legal/privacy/">Apple</ExtLink>
           </li>
           <li>
             <strong>Stripe</strong>, for sponsor and counsellor payments on our website. Stripe is
@@ -226,6 +253,10 @@ export default function PrivacyPolicy() {
             summaries such as habit names, categories, minutes, streaks and the names of your
             most-used apps, but not site names.{" "}
             <ExtLink href="https://groq.com/privacy-policy">Privacy policy</ExtLink>
+          </li>
+          <li>
+            <strong>Sentry</strong>, for crash reports, in the United States.{" "}
+            <ExtLink href="https://sentry.io/privacy/">Privacy policy</ExtLink>
           </li>
           <li>
             <strong>Google and Microsoft</strong>, for calendar features, if you connect them.{" "}
@@ -257,12 +288,12 @@ export default function PrivacyPolicy() {
         <P>Two things to know:</P>
         <UL>
           <li>
-            Deleting your account doesn&apos;t cancel a Google Play subscription. Cancel it in Google
-            Play as well, or you may keep being charged.
+            Deleting your account doesn&apos;t cancel a Google Play or App Store subscription. Cancel
+            it there as well, or you may keep being charged.
           </li>
           <li>
             We keep a list of email addresses that have asked not to hear from us, so we can respect
-            that. Google, Stripe and email providers keep their own records under their own policies.
+            that. Google, Apple, Stripe and email providers keep their own records under their own policies.
             Reports a partner already received by email stay in their inbox.
           </li>
         </UL>
@@ -318,7 +349,8 @@ export default function PrivacyPolicy() {
         <P>
           Arhbit doesn&apos;t track you across other companies&apos; apps or websites and doesn&apos;t
           use Apple&apos;s advertising identifier, so it doesn&apos;t ask for App Tracking
-          Transparency permission. Monitor and Shield are available on Android only. The data
+          Transparency permission. On iPhone, Arhbit doesn&apos;t use Screen Time data for
+          advertising or share it with anyone. The data
           described in this policy is what we declare in the App Store privacy labels and Google
           Play&apos;s Data safety section.
         </P>
