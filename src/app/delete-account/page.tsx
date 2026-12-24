@@ -25,7 +25,8 @@ export default function DeleteAccount() {
         <OL>
           <li>Open Arhbit and sign in.</li>
           <li>
-            Go to <strong>Settings</strong> and tap <strong>Delete account</strong>.
+            Go to <strong>You</strong>, then <strong>About</strong>, and tap <strong>Delete account</strong>. In
+            older versions it&apos;s in <strong>Settings</strong>.
           </li>
           <li>Confirm. Your account and data are deleted straight away.</li>
         </OL>
@@ -46,9 +47,10 @@ export default function DeleteAccount() {
       <Section title="Before you delete" id="before">
         <H3>Cancel your Shield subscription first</H3>
         <P>
-          Deleting your account doesn&apos;t cancel a subscription bought through Google Play. Cancel
-          it in the Play Store app under <strong>Payments &amp; subscriptions</strong>, or you may
-          keep being charged.
+          Deleting your account doesn&apos;t cancel a subscription bought through the App Store or
+          Google Play, and you may keep being charged. On iPhone, cancel it in{" "}
+          <strong>Settings</strong> under your name, then <strong>Subscriptions</strong>. On Android,
+          cancel it in the Play Store app under <strong>Payments &amp; subscriptions</strong>.
         </P>
         <H3>If you sponsor someone or run Arhbit Care</H3>
         <P>
@@ -77,14 +79,14 @@ export default function DeleteAccount() {
             that.
           </li>
           <li>
-            Payment records held by Google Play and Stripe, which they keep under their own policies
+            Payment records held by Apple, Google Play and Stripe, which they keep under their own policies
             and the law.
           </li>
           <li>Reports a partner already received by email, which stay in their inbox.</li>
         </UL>
         <P>
           Backups held by our providers are removed on their normal schedule. Read more in our{" "}
-          <Link href="/privacy" className="text-lavender-ink underline decoration-lavender/40 underline-offset-[3px] hover:decoration-lavender-ink">
+          <Link href="/privacy">
             Privacy Policy
           </Link>
           .

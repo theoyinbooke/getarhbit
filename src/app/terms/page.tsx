@@ -47,7 +47,7 @@ export default function TermsOfService() {
           </li>
           <li>
             You must notify us immediately at{" "}
-            <a href="mailto:clientservice@agnosyshealth.com?subject=Arhbit" className="text-lavender-ink underline decoration-lavender/40 underline-offset-[3px] hover:decoration-lavender-ink">
+            <a href="mailto:clientservice@agnosyshealth.com?subject=Arhbit">
               clientservice@agnosyshealth.com
             </a>{" "}
             if you suspect unauthorized access to your account.
@@ -435,13 +435,13 @@ export default function TermsOfService() {
         <UL>
           <li>
             <strong>Email:</strong>{" "}
-            <a href="mailto:clientservice@agnosyshealth.com?subject=Arhbit" className="text-lavender-ink underline decoration-lavender/40 underline-offset-[3px] hover:decoration-lavender-ink">
+            <a href="mailto:clientservice@agnosyshealth.com?subject=Arhbit">
               clientservice@agnosyshealth.com
             </a>
           </li>
           <li>
             <strong>Website:</strong>{" "}
-            <a href="https://arhbit.com" className="text-lavender-ink underline decoration-lavender/40 underline-offset-[3px] hover:decoration-lavender-ink">
+            <a href="https://arhbit.com">
               https://arhbit.com
             </a>
           </li>

@@ -34,7 +34,7 @@ export default function PrivacyPolicy() {
           <li>We don&apos;t sell your data, and we don&apos;t use it for advertising.</li>
           <li>
             You can delete your account and data from the app at any time, or{" "}
-            <Link href="/delete-account" className="text-lavender-ink underline decoration-lavender/40 underline-offset-[3px] hover:decoration-lavender-ink">
+            <Link href="/delete-account">
               without the app
             </Link>
             .
@@ -116,7 +116,7 @@ export default function PrivacyPolicy() {
         <H3>Coach</H3>
         <P>
           Your messages, Coach&apos;s replies, a running summary of long chats, and the things Coach
-          remembers about you, which you can review and remove in Settings. Coach can also read your
+          remembers about you, which you can review and remove in Coach&apos;s settings. Coach can also read your
           habit history. It doesn&apos;t receive your Monitor data, and it doesn&apos;t see which sites
           you visited.
         </P>
@@ -275,9 +275,9 @@ export default function PrivacyPolicy() {
 
         <H3>Deleting your account</H3>
         <P>
-          You can delete your account in <strong>Settings &gt; Delete account</strong>, or without
+          You can delete your account in <strong>You &gt; About &gt; Delete account</strong>, or without
           the app by following the steps on our{" "}
-          <Link href="/delete-account" className="text-lavender-ink underline decoration-lavender/40 underline-offset-[3px] hover:decoration-lavender-ink">
+          <Link href="/delete-account">
             account deletion page
           </Link>
           . Deleting in the app permanently removes your account, sign-in details, habits, Monitor
@@ -370,7 +370,7 @@ export default function PrivacyPolicy() {
           </li>
           <li>
             <strong>Website:</strong>{" "}
-            <a href="https://arhbit.com" className="text-lavender-ink underline decoration-lavender/40 underline-offset-[3px] hover:decoration-lavender-ink">
+            <a href="https://arhbit.com">
               arhbit.com
             </a>
           </li>

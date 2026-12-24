@@ -1,16 +1,22 @@
-import type { Metadata } from "next";
-import { Newsreader } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Figtree } from "next/font/google";
 import "./globals.css";
 
-const newsreader = Newsreader({
-  variable: "--font-newsreader",
+const figtree = Figtree({
+  variable: "--font-figtree",
   subsets: ["latin"],
-  style: ["normal", "italic"],
   display: "swap",
 });
 
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#120e1a" },
+  ],
+};
+
 const description =
-  "Arhbit is a habit tracker for building good habits and breaking hard ones, with partners who keep you honest. On iPhone and Android.";
+  "Arhbit is a habit tracker for building good habits and breaking hard ones, with partners beside you. On iPhone, and coming to Android.";
 
 export const metadata: Metadata = {
   title: "Arhbit — Small steps. Lasting habits.",
@@ -51,7 +57,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={newsreader.variable}>
+    <html lang="en" className={figtree.variable}>
       <body>{children}</body>
     </html>
   );
