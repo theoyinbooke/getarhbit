@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function DeleteAccount() {
   return (
-    <LegalLayout title="Delete your Arhbit account" lastUpdated="December 1, 2026">
+    <LegalLayout title="Delete your Arhbit account" lastUpdated="December 23, 2026">
       <Section>
         <P>
           You can delete your Arhbit account and its data at any time, from the Arhbit app or by
@@ -35,8 +35,8 @@ export default function DeleteAccount() {
         <OL>
           <li>
             Email{" "}
-            <Mail to="privacy@arhbit.com" subject="Delete my account" /> from the email address
-            you use to sign in to Arhbit, with the subject &ldquo;Delete my account&rdquo;.
+            <Mail to="clientservice@agnosyshealth.com" subject="Delete my Arhbit account" /> from the email address
+            you use to sign in to Arhbit, with the subject &ldquo;Delete my Arhbit account&rdquo;.
           </li>
           <li>We&apos;ll reply to confirm the request came from you.</li>
           <li>We delete the account and its data within 30 days and email you when it&apos;s done.</li>

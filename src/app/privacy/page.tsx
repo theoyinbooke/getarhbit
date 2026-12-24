@@ -311,7 +311,7 @@ export default function PrivacyPolicy() {
       <Section title="7. Your rights">
         <P>
           You can see and change most of your data in the app, delete it as described above, and
-          contact <Mail to="privacy@arhbit.com" /> for a copy of your data or with any other request.
+          contact <Mail to="clientservice@agnosyshealth.com" subject="Arhbit privacy" /> for a copy of your data or with any other request.
           You can turn off Monitor, Coach memory, notifications and calendar access at any time.
         </P>
         <P>
@@ -332,7 +332,7 @@ export default function PrivacyPolicy() {
       <Section title="8. Children">
         <P>
           Arhbit is for adults. It isn&apos;t for anyone under 18, and we don&apos;t knowingly
-          collect their data. Contact <Mail to="privacy@arhbit.com" /> if you think a child has given
+          collect their data. Contact <Mail to="clientservice@agnosyshealth.com" subject="Arhbit privacy" /> if you think a child has given
           us information, and we&apos;ll delete it.
         </P>
       </Section>
@@ -366,10 +366,7 @@ export default function PrivacyPolicy() {
       <Section title="12. Contact">
         <UL>
           <li>
-            <strong>Privacy:</strong> <Mail to="privacy@arhbit.com" />
-          </li>
-          <li>
-            <strong>Support:</strong> <Mail to="support@arhbit.com" />
+            <strong>Privacy and support:</strong> <Mail to="clientservice@agnosyshealth.com" subject="Arhbit" />
           </li>
           <li>
             <strong>Website:</strong>{" "}

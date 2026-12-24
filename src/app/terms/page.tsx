@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function TermsOfService() {
   return (
-    <LegalLayout title="Terms of Service" lastUpdated="December 1, 2026">
+    <LegalLayout title="Terms of Service" lastUpdated="December 23, 2026">
       <Section>
         <P>
           These Terms of Service (&ldquo;Terms&rdquo;) govern your access to and use of the Arhbit
@@ -47,8 +47,8 @@ export default function TermsOfService() {
           </li>
           <li>
             You must notify us immediately at{" "}
-            <a href="mailto:support@arhbit.com" className="text-lavender-ink underline decoration-lavender/40 underline-offset-[3px] hover:decoration-lavender-ink">
-              support@arhbit.com
+            <a href="mailto:clientservice@agnosyshealth.com?subject=Arhbit" className="text-lavender-ink underline decoration-lavender/40 underline-offset-[3px] hover:decoration-lavender-ink">
+              clientservice@agnosyshealth.com
             </a>{" "}
             if you suspect unauthorized access to your account.
           </li>
@@ -165,7 +165,7 @@ export default function TermsOfService() {
           <li>
             You may cancel at any time. Cancel App Store purchases in your App Store account
             settings, and sponsorships or Care plans from the links we provide or by emailing{" "}
-            <InLink href="mailto:support@arhbit.com">support@arhbit.com</InLink>. Cancellation
+            <InLink href="mailto:clientservice@agnosyshealth.com?subject=Arhbit">clientservice@agnosyshealth.com</InLink>. Cancellation
             takes effect at the end of the current billing period.
           </li>
           <li>
@@ -435,8 +435,8 @@ export default function TermsOfService() {
         <UL>
           <li>
             <strong>Email:</strong>{" "}
-            <a href="mailto:support@arhbit.com" className="text-lavender-ink underline decoration-lavender/40 underline-offset-[3px] hover:decoration-lavender-ink">
-              support@arhbit.com
+            <a href="mailto:clientservice@agnosyshealth.com?subject=Arhbit" className="text-lavender-ink underline decoration-lavender/40 underline-offset-[3px] hover:decoration-lavender-ink">
+              clientservice@agnosyshealth.com
             </a>
           </li>
           <li>

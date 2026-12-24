@@ -87,8 +87,7 @@ export function SiteFooter() {
           <Link href="/delete-account">Delete your account</Link>
         </FooterColumn>
         <FooterColumn title="Contact">
-          <a href="mailto:support@arhbit.com">support@arhbit.com</a>
-          <a href="mailto:privacy@arhbit.com">privacy@arhbit.com</a>
+          <a href="mailto:clientservice@agnosyshealth.com?subject=Arhbit" className="break-words">clientservice@agnosyshealth.com</a>
         </FooterColumn>
       </div>
       <div className="mx-auto max-w-6xl border-t border-divider px-6 py-6 text-[13px] text-text-light">
