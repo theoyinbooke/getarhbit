@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicy() {
   return (
-    <LegalLayout title="Privacy Policy" lastUpdated="December 23, 2026">
+    <LegalLayout title="Privacy Policy" lastUpdated="December 31, 2026">
       <Section>
         <P>
           Arhbit (&ldquo;we&rdquo;, &ldquo;us&rdquo;) runs the Arhbit mobile app and arhbit.com.
@@ -26,6 +26,10 @@ export default function PrivacyPolicy() {
             If you turn on Monitor on Android, your phone sends us the time you spend in apps and the
             names of sites it looks up. We keep only what matches the categories you track. On iPhone,
             your Screen Time usage stays on your phone.
+          </li>
+          <li>
+            If a habit counts your steps, workouts or sleep, the numbers stay on your phone. We only
+            get the goal and the days you reached it.
           </li>
           <li>
             Your accountability partners see the category, a count and a time. They never see which
@@ -52,7 +56,23 @@ export default function PrivacyPolicy() {
         <H3>Habits</H3>
         <P>
           The habits you create, when you complete or skip them, slips and urges you log, and any
-          notes you add.
+          notes you add. If you set up a habit before you have an account, it stays on your phone
+          until you sign in.
+        </P>
+
+        <H3>Steps, workouts and sleep (only if you turn it on)</H3>
+        <P>
+          If you let a habit count your steps, workouts or sleep, Arhbit reads the ones you choose
+          from Apple Health or Android&apos;s Health Connect: your daily steps, how long your workouts
+          were and what kind, or when you fell asleep and for how long. Arhbit only reads them, and
+          never adds or changes anything there.
+        </P>
+        <P>
+          The numbers stay on your phone. They are never sent to us, to Coach, to a partner or to
+          anyone else. We receive your goal and the days you reached it, so the habit can be checked
+          off. If you use Coach, it can see that goal and those days. A partner you share the habit
+          with sees that it was done. We don&apos;t use any of this for advertising, and we don&apos;t
+          sell it. You can stop it on the habit&apos;s page, or in Apple Health or Health Connect.
         </P>
 
         <H3>Monitor on Android (only if you turn it on)</H3>
@@ -69,7 +89,8 @@ export default function PrivacyPolicy() {
             (for example, example.com), never the pages, what you type or what you see. All other
             traffic carries on as normal, and there is no remote VPN server. Your phone sends us the
             site names with counts and times. We keep the ones in categories you track, and discard
-            the rest. Names waiting to be sent stay on your phone for up to 30 days.
+            the rest. If you let blocking keep a habit such as &ldquo;Stop gambling&rdquo;, we save
+            that one of those sites was opened on that day, not which one. Names waiting to be sent stay on your phone for up to 30 days.
           </li>
           <li>
             <strong>Your list of apps.</strong> When you add an app to a category, the app reads the
@@ -87,7 +108,9 @@ export default function PrivacyPolicy() {
         <P>
           On iPhone, Monitor and Guard use Apple&apos;s Screen Time, and need your permission first.
           The apps and sites you choose, how long you use them and what gets blocked stay on your
-          phone. We receive the categories you turn on and the limits you set for them.
+          phone. We receive the categories you turn on and the limits you set for them. If your app
+          limit or blocking keeps a habit for you, every day counts as kept unless you tell Arhbit to
+          count a slip. That slip is all we receive.
         </P>
 
         <H3>Shield</H3>
@@ -312,13 +335,14 @@ export default function PrivacyPolicy() {
         <P>
           You can see and change most of your data in the app, delete it as described above, and
           contact <Mail to="clientservice@agnosyshealth.com" subject="Arhbit privacy" /> for a copy of your data or with any other request.
-          You can turn off Monitor, Coach memory, notifications and calendar access at any time.
+          You can turn off Monitor, Coach memory, notifications, calendar access and step, workout or
+          sleep goals at any time.
         </P>
         <P>
           <strong>In the EEA and UK</strong>, you also have rights to access, correct, erase,
           restrict and object to processing, and to data portability, and you can complain to your
           data protection authority. We rely on your explicit consent for Monitor, for sensitive
-          information about your recovery, and for notifications; on our contract with you to provide
+          information about your recovery, for steps, workouts and sleep, and for notifications; on our contract with you to provide
           the service; and on our legitimate interests in keeping it secure and working. You can
           withdraw consent at any time by turning the feature off.
         </P>
@@ -350,7 +374,8 @@ export default function PrivacyPolicy() {
           Arhbit doesn&apos;t track you across other companies&apos; apps or websites and doesn&apos;t
           use Apple&apos;s advertising identifier, so it doesn&apos;t ask for App Tracking
           Transparency permission. On iPhone, Arhbit doesn&apos;t use Screen Time data for
-          advertising or share it with anyone. The data
+          advertising or share it with anyone. The same goes for what it reads from Apple Health and
+          Health Connect. The data
           described in this policy is what we declare in the App Store privacy labels and Google
           Play&apos;s Data safety section.
         </P>
