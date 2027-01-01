@@ -66,7 +66,7 @@ export default function DeleteAccount() {
           <li>Habits, check-ins, slips, urges and notes</li>
           <li>Monitor history, reports and device records</li>
           <li>Coach chats and the things Coach remembers about you</li>
-          <li>Accountability partners and their messages to you</li>
+          <li>Accountability partners, and your chats with them (for both of you)</li>
           <li>Subscription and sponsorship records</li>
         </UL>
         <P>Monitoring stops on your phone, and anything waiting to be sent is removed.</P>

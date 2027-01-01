@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicy() {
   return (
-    <LegalLayout title="Privacy Policy" lastUpdated="December 31, 2026">
+    <LegalLayout title="Privacy Policy" lastUpdated="January 1, 2027">
       <Section>
         <P>
           Arhbit (&ldquo;we&rdquo;, &ldquo;us&rdquo;) runs the Arhbit mobile app and arhbit.com.
@@ -184,6 +184,17 @@ export default function PrivacyPolicy() {
           The name and email address you give us for a partner, and messages and reactions they send
           you. If you join Arhbit Care, the counsellor&apos;s details and your connection to them.
         </P>
+        <P>
+          If you and a partner both use Arhbit, you can message each other in the app. We store the
+          messages, nudges and cheers you send, when you sent them, whether there are unread ones, and
+          whether a nudged habit got done. We also store who you block. The chat isn&apos;t end-to-end
+          encrypted. We don&apos;t send it to any AI company. A note you ask Coach to send to a partner
+          goes through Coach first, as described in section 4.
+        </P>
+        <P>
+          If you report a partner, we keep the last 20 messages between you with the report, so we can
+          look into it. We read messages when one of you reports the other, or when the law requires it.
+        </P>
 
         <H3>Payments on our website</H3>
         <P>
@@ -242,7 +253,9 @@ export default function PrivacyPolicy() {
       <Section title="3. Who sees your information">
         <P>
           <strong>Accountability partners you add.</strong> Depending on your settings, they receive
-          habit names, whether you completed them and your streaks. For Monitor and Shield, they see
+          habit names, whether you completed them and your streaks. In the app, they see the recent
+          weeks of each habit you share with them and what&apos;s still open today. For a habit you want
+          to stop, they see your slips there only if you turn that on. For Monitor and Shield, they see
           the category, counts, times, clean days and coverage, urges you rode out, Guard pauses,
           changes to your Guard settings, and whether monitoring is off or your phone has stopped
           reporting. <strong>They never see which sites you visited or which apps you used.</strong>{" "}
@@ -276,7 +289,9 @@ export default function PrivacyPolicy() {
             <ExtLink href="https://resend.com/legal/privacy-policy">Privacy policy</ExtLink>
           </li>
           <li>
-            <strong>Expo</strong>, for app updates and push notifications.{" "}
+            <strong>Expo</strong>, for app updates and push notifications. When a partner messages or
+            nudges you, the words in the notification pass through Expo, and then Apple or Google, to
+            reach your phone.{" "}
             <ExtLink href="https://expo.dev/privacy">Privacy policy</ExtLink>
           </li>
           <li>
@@ -325,6 +340,12 @@ export default function PrivacyPolicy() {
           that&apos;s offered. Notifications are removed after a few days, apart from those in your
           accountability inbox.
         </P>
+        <P>
+          You can take back a message you sent, which removes its words from the chat. When you and a
+          partner stop being partners, the chat is deleted for both of you. If either of you reported
+          the other, the report and the messages kept with it stay until one of you deletes their
+          account.
+        </P>
 
         <H3>Deleting your account</H3>
         <P>
@@ -334,7 +355,7 @@ export default function PrivacyPolicy() {
             account deletion page
           </Link>
           . Deleting in the app permanently removes your account, sign-in details, habits, Monitor
-          history, reports, Coach chats and memories, urge records, partners and subscription records
+          history, reports, Coach chats and memories, urge records, partners, chats with them and subscription records
           from our systems straight away. Monitoring stops on your phone, and anything waiting to be
           sent is removed. Requests by email are completed within 30 days.
         </P>

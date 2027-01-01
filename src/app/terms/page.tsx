@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function TermsOfService() {
   return (
-    <LegalLayout title="Terms of Service" lastUpdated="December 23, 2026">
+    <LegalLayout title="Terms of Service" lastUpdated="January 1, 2027">
       <Section>
         <P>
           These Terms of Service (&ldquo;Terms&rdquo;) govern your access to and use of the Arhbit
@@ -110,18 +110,43 @@ export default function TermsOfService() {
           your behalf. You are solely responsible for the email addresses you provide. We send
           accountability-related emails only — we do not use partner email addresses for marketing.
         </P>
+
+        <H3>3.4 Messages Between Partners</H3>
+        <P>
+          Partners who both use the App can message, nudge and cheer each other. We have no tolerance
+          for abusive users or objectionable content. You agree not to send messages that harass,
+          threaten, shame or sexually exploit anyone, that encourage self-harm, or that are hateful,
+          illegal or spam.
+        </P>
+        <UL>
+          <li>
+            You can report or block a partner from the App at any time. Blocking ends the partnership
+            and deletes the chat.
+          </li>
+          <li>
+            We review reports within 24 hours. We may remove content, and suspend or terminate the
+            account of anyone who breaks these rules.
+          </li>
+          <li>
+            Messages come from your partner, not from us. They are not medical or professional advice,
+            and the chat is not an emergency service. If you or someone else is in danger, contact your
+            local emergency number.
+          </li>
+        </UL>
       </Section>
 
       <Section title="4. User Content">
         <UL>
           <li>
             <strong>Ownership:</strong> You retain ownership of all content you create within the
-            Service, including habit names, notes, and descriptions (&ldquo;User Content&rdquo;).
+            Service, including habit names, notes, descriptions, and messages to partners
+            (&ldquo;User Content&rdquo;).
           </li>
           <li>
             <strong>License to us:</strong> By creating User Content, you grant us a limited,
             non-exclusive, royalty-free license to store, process, and display your User Content
-            solely as necessary to provide and improve the Service.
+            solely as necessary to provide and improve the Service. This includes showing your messages
+            to the partner you send them to.
           </li>
           <li>
             <strong>Responsibility:</strong> You are solely responsible for your User Content. You
