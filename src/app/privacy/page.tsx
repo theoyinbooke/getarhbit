@@ -157,12 +157,17 @@ export default function PrivacyPolicy() {
           </li>
         </UL>
 
-        <H3>Coach</H3>
+        <H3>Coach and AI insights</H3>
         <P>
           Your messages, Coach&apos;s replies, a running summary of long chats, and the things Coach
           remembers about you, which you can review and remove in Coach&apos;s settings. Coach can also read your
           habit history. It doesn&apos;t receive your Monitor data, and it doesn&apos;t see which sites
           you visited.
+        </P>
+        <P>
+          Coach and insights use AI from the companies named in section 4. Nothing is sent to them
+          until you start Coach or ask for an insight, and the screen tells you so before you do. You
+          can turn this off at any time in Coach&apos;s settings, under Use AI.
         </P>
 
         <H3>Calendar</H3>
@@ -287,15 +292,19 @@ export default function PrivacyPolicy() {
           </li>
           <li>
             <strong>OpenRouter</strong>, and the AI model provider it routes to, for Coach. Your
-            messages and the context Coach reads are sent to generate replies. We use OpenRouter&apos;s
+            messages and what Coach reads to answer them are sent: your first name, your habits, notes
+            and plans, the names of your partners, what Coach remembers, and when you&apos;re busy if
+            you connected a calendar. We use OpenRouter&apos;s
             settings that route only to providers that don&apos;t retain your data or use it for
             training.{" "}
             <ExtLink href="https://openrouter.ai/privacy">Privacy policy</ExtLink>
           </li>
           <li>
-            <strong>Groq</strong>, for habit, Monitor and monthly Wrap insights. It receives
-            summaries such as habit names, categories, minutes, streaks and the names of your
-            most-used apps, but not site names.{" "}
+            <strong>Groq</strong>, for insights about a habit or your social media time, and for
+            words in your monthly Wrap. It receives the habit&apos;s name and plan, the slips, urges and
+            better choices you logged with their notes, your totals for the month, your average time on
+            social media and the names of your most-used social apps. It never receives site names, or
+            anything Monitor counts about adult content or gambling.{" "}
             <ExtLink href="https://groq.com/privacy-policy">Privacy policy</ExtLink>
           </li>
           <li>
@@ -356,7 +365,7 @@ export default function PrivacyPolicy() {
         <P>
           You can see and change most of your data in the app, delete it as described above, and
           contact <Mail to="clientservice@agnosyshealth.com" subject="Arhbit privacy" /> for a copy of your data or with any other request.
-          You can turn off Monitor, Coach memory, notifications, calendar access and step, workout,
+          You can turn off Monitor, AI, Coach memory, notifications, calendar access and step, workout,
           sleep or app time goals at any time.
         </P>
         <P>
