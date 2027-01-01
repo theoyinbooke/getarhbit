@@ -32,6 +32,10 @@ export default function PrivacyPolicy() {
             get the goal and the days you reached it.
           </li>
           <li>
+            If a habit counts time in an app, which app it is and how long you used it for that habit
+            stay on your phone.
+          </li>
+          <li>
             Your accountability partners see the category, a count and a time. They never see which
             sites you visited or which apps you used.
           </li>
@@ -73,6 +77,23 @@ export default function PrivacyPolicy() {
           off. If you use Coach, it can see that goal and those days. A partner you share the habit
           with sees that it was done. We don&apos;t use any of this for advertising, and we don&apos;t
           sell it. You can stop it on the habit&apos;s page, or in Apple Health or Health Connect.
+        </P>
+
+        <H3>Time in an app (only if you turn it on)</H3>
+        <P>
+          You can let a habit count the time you spend in an app, such as 15 minutes a day in a Bible
+          app. You choose the app and the minutes. The app you choose for a habit, and the time
+          counted for it, stay on your phone. They are never sent to us, to Coach, to a partner or to
+          anyone else. We receive your goal in minutes and the days it was reached, so the habit can
+          be checked off. If you use Coach, it can see that goal and those days. A partner you share
+          the habit with sees that it was done.
+        </P>
+        <P>
+          On Android, Arhbit reads the time with the usage access permission. If you allow that only
+          for a habit, we don&apos;t receive any of your app usage. If you also turn on Monitor, what
+          it sends is described below. On iPhone, Apple&apos;s Screen Time counts the minutes, Arhbit
+          isn&apos;t told which app you chose, and the day is saved when you check it off. You can stop
+          it on the habit&apos;s page.
         </P>
 
         <H3>Monitor on Android (only if you turn it on)</H3>
@@ -335,8 +356,8 @@ export default function PrivacyPolicy() {
         <P>
           You can see and change most of your data in the app, delete it as described above, and
           contact <Mail to="clientservice@agnosyshealth.com" subject="Arhbit privacy" /> for a copy of your data or with any other request.
-          You can turn off Monitor, Coach memory, notifications, calendar access and step, workout or
-          sleep goals at any time.
+          You can turn off Monitor, Coach memory, notifications, calendar access and step, workout,
+          sleep or app time goals at any time.
         </P>
         <P>
           <strong>In the EEA and UK</strong>, you also have rights to access, correct, erase,
